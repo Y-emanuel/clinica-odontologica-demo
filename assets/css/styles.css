@@ -1,0 +1,98 @@
+/* ================================================================
+   RESET Y ESTILOS BASE
+   ================================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8fafc;
+    color: #0f172a;
+}
+
+/* ================================================================
+   BOTONES
+   ================================================================ */
+.btn-primary {
+    background: #0f4c81;
+    color: #fff;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 14px rgba(15, 76, 129, 0.25);
+}
+.btn-primary:hover {
+    background: #1e5a94;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(15, 76, 129, 0.35);
+}
+
+.btn-outline {
+    border: 2px solid #0f4c81;
+    color: #0f4c81;
+    font-weight: 600;
+    transition: all 0.2s ease;
+    background: transparent;
+}
+.btn-outline:hover {
+    background: #0f4c81;
+    color: #fff;
+}
+
+/* ================================================================
+   BADGES Y DECORACIONES
+   ================================================================ */
+.badge-soft {
+    background: #e2e8f0;
+    color: #0f4c81;
+    font-weight: 600;
+}
+
+.accent-line {
+    width: 60px;
+    height: 4px;
+    background: #0f4c81;
+    border-radius: 4px;
+}
+
+.card-shadow {
+    box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.08);
+}
+
+h1, h2, h3 {
+    letter-spacing: -0.02em;
+}
+
+/* ================================================================
+   FAQ (ACORDEÓN)
+   ================================================================ */
+.faq-question {
+    cursor: pointer;
+    user-select: none;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+    padding: 0 1.25rem;
+}
+
+.faq-answer.open {
+    max-height: 300px;
+    padding: 1.25rem 1.25rem 0 1.25rem;
+}
+
+.faq-icon {
+    transition: transform 0.3s ease;
+}
+
+.faq-icon.rotated {
+    transform: rotate(180deg);
+}
